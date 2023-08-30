@@ -2,7 +2,7 @@ Get the interpreter from the repository https://github.com/pik33/P2-Retromachine
 
 Flash the compiled interpreter binary to the P2-EC32 flash memory using Flexprop.
 
-Prepare the SD card: if not in FAT32 format, format it as FAT32. Create 'bin', 'bas' and 'media' directories in the main directory of the card. The card doesn't need to be empty, it only has to have these 3 directories in it
+Prepare the SD card: if not in FAT32 format, format it as FAT32. Create 'bin', 'bas' and 'media' directories in the main directory of the card. The card doesn't need to be empty, it only has to be FAT32 formatted and have these 3 directories in it
 Place your precompiled binary files that you want to use with a P2 in 'bin' directory. Copy 'media' directory (with 's' and 'h' dirs inside) from the repository to the SD
 The interpreter will load and save Basic programs from the 'bas' directory. There is an 'examples' folder in the repository: you can copy these examples there.
 
